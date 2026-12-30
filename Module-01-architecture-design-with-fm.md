@@ -19,3 +19,8 @@
     * Fine tuning - train with specific examples - model weight changed
     * Continued pretraining (CPT) -  train with domain-specific data - model weight changed
   * Why - reduce model dev cost, accelerate AI app dev, same model across business usecases, enable domain specific customization.
+# Foundation Model Type & Selection
+* Two primary category - General purpose and specialized model
+* Geneal Purpose - perform various diff kinds tasks various domains.offer flexibility and breadth across mutiple apps.cost effective for diverse workload
+* Specialized - single critical task with high precision in specific domain. Reduce error in high-stakes scenarios. Better understanding of specialized terminology and context.
+# Integration and deployment approach 
